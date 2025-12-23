@@ -1,0 +1,28 @@
+// Traditional function
+function compare(a, b) {
+  return a - b
+}
+
+ages.sort(compare)
+
+ages.sort((a, b) => a - b)
+
+// Same meaning, different styles:
+
+First parameter = accumulator (running total)
+
+Second parameter = current element
+
+// 1. Shortest (one line, no braces)
+const ages = [19, 22, 19, 24]
+ages.sort((a, b) => a - b)
+
+// 2. With braces (multiple lines)
+ages.sort((a, b) => {
+  return a - b
+})
+
+// 3. Traditional function (older style)
+ages.sort(function(a, b) {
+  return a - b
+})
