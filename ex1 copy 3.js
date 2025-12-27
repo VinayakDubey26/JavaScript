@@ -1,0 +1,10 @@
+let firstName="John";
+let lastName="Doe";
+let age=30;
+let isMarried=false;
+let year=2025;
+console.log(typeof firstName);
+console.log(typeof lastName);
+console.log(typeof age);
+console.log(typeof isMarried);
+console.log(typeof year);
